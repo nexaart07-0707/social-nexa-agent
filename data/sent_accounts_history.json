@@ -15,6 +15,22 @@
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "barstockexchangejuhu": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "bira91taproom": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "bombaydaak": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "borabora": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "cafeameyzing": {
     "first_sent_date": "2026-12-07",
     "run": "run2"
@@ -47,16 +63,40 @@
     "first_sent_date": "2026-10-02",
     "run": "run2"
   },
+  "chembursocial": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "cloud9": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "commonhousetaproom": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "costa": {
     "first_sent_date": "2026-10-17",
+    "run": "run2"
+  },
+  "eddiescafebarr": {
+    "first_sent_date": "2026-12-09",
     "run": "run2"
   },
   "finebakery": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "gatewaytaproom": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "gulshancafe": {
     "first_sent_date": "2026-10-16",
+    "run": "run2"
+  },
+  "hotelgeetarestobar": {
+    "first_sent_date": "2026-12-09",
     "run": "run2"
   },
   "iranicafe": {
@@ -74,6 +114,18 @@
   "kamat": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
+  },
+  "kharsocial": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "leos": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "lordofthedrinks": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
   },
   "maniscafe": {
     "first_sent_date": "2026-10-02",
@@ -115,6 +167,10 @@
     "first_sent_date": "2026-10-08",
     "run": "run1"
   },
+  "rudelounge": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "schoolcafeteria": {
     "first_sent_date": "2026-12-07",
     "run": "run2"
@@ -127,6 +183,10 @@
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "shreelaxmibarandrestaurant": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "shrirenuka": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
@@ -134,6 +194,14 @@
   "swathi": {
     "first_sent_date": "2026-12-06",
     "run": "run1"
+  },
+  "taprestobar": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "thebarstockexchange": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
   },
   "thecakehouse": {
     "first_sent_date": "2026-11-23",
@@ -143,8 +211,20 @@
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "thefinchmumbai": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
+  "theirishhouse": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
+  },
   "thepaanstudio": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
+  },
+  "totosgarage": {
+    "first_sent_date": "2026-12-09",
+    "run": "run2"
   }
 }
