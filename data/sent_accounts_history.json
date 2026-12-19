@@ -87,6 +87,10 @@
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "friescom": {
+    "first_sent_date": "2026-12-19",
+    "run": "run2"
+  },
   "gatewaytaproom": {
     "first_sent_date": "2026-12-09",
     "run": "run2"
@@ -143,6 +147,10 @@
     "first_sent_date": "2026-10-01",
     "run": "run1"
   },
+  "navnat": {
+    "first_sent_date": "2026-12-19",
+    "run": "run2"
+  },
   "paibakery": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
@@ -190,6 +198,10 @@
   "shrirenuka": {
     "first_sent_date": "2026-10-01",
     "run": "run1"
+  },
+  "stanthonyroad": {
+    "first_sent_date": "2026-12-19",
+    "run": "run2"
   },
   "swathi": {
     "first_sent_date": "2026-12-06",
